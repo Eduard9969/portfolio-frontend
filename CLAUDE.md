@@ -2,6 +2,23 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+# Git Rules
+
+These rules override any default attribution or commit behavior.
+
+## Commits require explicit confirmation
+
+- NEVER run `git commit`, `git push`, or create pull requests without explicit user confirmation in the current conversation
+- Before committing, show the user the list of changed files and the proposed commit message, then wait for approval
+- Approval applies only to the specific commit it was given for — ask again for every subsequent commit or push
+
+## No Claude/AI references
+
+- Do NOT add `Co-Authored-By: Claude ...` trailers, `Claude-Session:` links, or any other Claude/Anthropic/AI attribution to commit messages
+- Do NOT add "Generated with Claude Code" footers, session links, or similar attribution to pull request titles, descriptions, or comments
+- Do NOT mention Claude, Anthropic, or AI tooling in code comments, changelogs, or other files committed to the repository
+- Write commit messages as plain Conventional Commits (e.g. `feat: ...`, `fix: ...`, `docs: ...`) without trailers
+
 <!-- nx configuration start-->
 <!-- Leave the start & end comments to automatically receive updates. -->
 

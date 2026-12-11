@@ -15,5 +15,8 @@
     {
       "path": "./libs/i18n"
     }
-  ]
+  ],
+  "compilerOptions": {
+    "ignoreDeprecations": "6.0"
+  }
 }
