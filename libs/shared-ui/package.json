@@ -20,7 +20,7 @@
     "name": "shared-ui"
   },
   "dependencies": {
-    "@fontsource/lato": "^5.2.7",
+    "@fontsource/lato": "^5.3.1",
     "@org/i18n": "workspace:*"
   }
 }
