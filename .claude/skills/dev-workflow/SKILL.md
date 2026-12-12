@@ -24,7 +24,7 @@ Package manager: **pnpm**. Always prefix Nx commands with `pnpm nx`.
 
 ## Notes
 
-- E2e tests start the app automatically via `preview` target — no need to run the dev server separately.
+- E2e tests start the app automatically via the `dev` target (Playwright `webServer`) — no need to run the dev server separately.
 - Storybook is only configured for `shared-ui`.
 - `test` target depends on `^build` (builds lib deps first).
 - Never run `vite` / `vitest` / `playwright` directly — always go through `pnpm nx`.

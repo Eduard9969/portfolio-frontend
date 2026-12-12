@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/eduard9969/portfolio-frontend/actions/workflows/ci.yml/badge.svg)](https://github.com/eduard9969/portfolio-frontend/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Node](https://img.shields.io/badge/node-%E2%89%A520-339933?logo=node.js&logoColor=white)](https://nodejs.org)
+[![Node](https://img.shields.io/badge/node-%E2%89%A522.12-339933?logo=node.js&logoColor=white)](https://nodejs.org)
 [![pnpm](https://img.shields.io/badge/pnpm-%E2%89%A511-F69220?logo=pnpm&logoColor=white)](https://pnpm.io)
 
 An open-source Nx monorepo powering a personal portfolio web app. The app renders a profile from a JSON source — a local file or an API response — and validates it against a schema before rendering. The profile shape drives dynamic section rendering, and the UI is fully localizable.
@@ -44,11 +44,11 @@ An open-source Nx monorepo powering a personal portfolio web app. The app render
 
 ## Tech stack
 
-React 19 · TypeScript · Vite · Tailwind CSS v4 · Nx 22 · react-intl · TanStack Query · Zod · Vitest · Playwright · Storybook
+React 19 · TypeScript · Vite · Tailwind CSS v4 · Nx 24 · react-intl · TanStack Query · Zod · Vitest · Playwright · Storybook
 
 ## Prerequisites
 
-- Node.js ≥ 20
+- Node.js ≥ 22.12 (CI uses Node 24)
 - pnpm ≥ 11
 
 ## Getting started
@@ -122,7 +122,7 @@ pnpm test                                          # unit tests (Vitest) across 
 pnpm nx run @org/portfolio-app-e2e:e2e              # Playwright e2e tests
 ```
 
-CI (`.github/workflows/ci.yml`) runs lint, unit tests, build, typecheck, and the Chromium e2e suite on every push and pull request.
+CI (`.github/workflows/ci.yml`) runs lint, unit tests, build, typecheck, and the Chromium e2e suite on every pull request and on pushes to `main`.
 
 ## Deployment
 
@@ -133,7 +133,7 @@ Enable it once per repository under **Settings → Pages → Source: GitHub Acti
 ## Contributing
 
 1. Fork the repository
-2. Create a feature branch: `git checkout -b feat/your-feature`
+2. Create a feature branch: `git checkout -b features/your-feature`
 3. Commit your changes following [Conventional Commits](https://www.conventionalcommits.org/)
 4. Run `pnpm lint`, `pnpm typecheck`, and `pnpm test` before opening a pull request
 5. Open a pull request
